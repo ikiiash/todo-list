@@ -1,0 +1,41 @@
+.category-layout {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    height: 100%;
+    gap: 10px;
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.category-header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.category-header .datetime {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.2;
+}
+
+.category-header .datetime .date {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.category-header .datetime .time {
+    font-size: 14px;
+    color: #666;
+}
+
+.category-layout > *:nth-child(2) {
+    padding: 20px;
+    overflow-y: auto;
+}

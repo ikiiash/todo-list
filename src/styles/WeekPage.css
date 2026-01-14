@@ -1,0 +1,46 @@
+.week-page {
+    width: 100%;
+    padding: 20px;
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.week-page h2 {
+    margin-bottom: 24px;
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+}
+
+.week-list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    gap: 30px;
+}
+
+.week-item {
+    flex: 1;
+}
+
+.week-link {
+    display: block;
+    width: 100%;
+    padding: 12px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    background-color: #f5f5f5;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.week-link:hover {
+    background-color: #1A73E8;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
